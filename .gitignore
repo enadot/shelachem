@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# env / secrets — מחויבים רק קבצי .example
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# build artifacts
+.next/
+out/
+build/
+
+# logs
+*-debug.log*
+
+# os
+.DS_Store
